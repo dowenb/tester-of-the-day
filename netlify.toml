@@ -1,0 +1,5 @@
+# Vue CLI 4 needs these to install and build on current Node.
+[build.environment]
+NODE_VERSION = "22"
+NPM_FLAGS = "--legacy-peer-deps"
+NODE_OPTIONS = "--openssl-legacy-provider"
