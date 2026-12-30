@@ -1,6 +1,6 @@
 <template>
   <div class="hall">
-    <a href="https://testeroftheday.fullsnacktester.com/"
+    <a href="https://2022.fullsnacktester.com/"
       ><img
         class="logo"
         src="../assets/totd_hall_banner.svg"
@@ -20,15 +20,15 @@
     </p>
     <p class="bigLink">
       Find the full list of 2022 winners here:
-      <a href="https://2022.testeroftheday.com"
-        >https://2022.testeroftheday.com</a
+      <a href="https://2022.fullsnacktester.com"
+        >https://2022.fullsnacktester.com</a
       >
     </p>
     <br />
     <p class="bigLink">
       Find the full list of 2021 winners here:
-      <a href="https://2021.testeroftheday.com"
-        >https://2021.testeroftheday.com</a
+      <a href="https://2021.fullsnacktester.com"
+        >https://2021.fullsnacktester.com</a
       >
     </p>
     <br />
