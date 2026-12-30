@@ -6,7 +6,7 @@
 
 ## Published site
 
-Available at: <https://testeroftheday.com/>
+Available at: <https://2022.fullsnacktester.com/>
 
 ## Project setup
 
