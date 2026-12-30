@@ -1,6 +1,6 @@
 <template>
   <div class="hall">
-    <a href="https://testeroftheday.com"
+    <a href="https://2022.fullsnacktester.com"
       ><img
         class="logo"
         src="../assets/hall-of-fame-header-2021.png"
@@ -9,22 +9,19 @@
     </a>
     <p>Celebrating the Software Testing Community, every day.</p>
     <p>
-      To Nominate someone,
-      <a href="http://testeroftheday.com/forms/nominate"
-        >simply fill out the form</a
-      >.
+      The award ran until December 2022. Nominations are now closed.
     </p>
     <p class="bigLink">
       Find the full list of 2022 winners here:
-      <a href="https://2022.testeroftheday.com"
-        >https://2022.testeroftheday.com</a
+      <a href="https://2022.fullsnacktester.com"
+        >https://2022.fullsnacktester.com</a
       >
     </p>
     <br />
     <p class="bigLink">
       Find the full list of 2020 winners here:
-      <a href="https://2020.testeroftheday.com"
-        >https://2020.testeroftheday.com</a
+      <a href="https://2020.fullsnacktester.com"
+        >https://2020.fullsnacktester.com</a
       >
     </p>
     <br />
